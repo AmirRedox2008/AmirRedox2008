@@ -5,7 +5,7 @@
 
 <p align="center">
 <a href="https://github.com/AmirRedox2008"><img src="https://img.shields.io/badge/GitHub-AmirRedox2008-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="mailto:amirdrgo@gmail.com"><img src="https://img.shields.io/badge/Email-youremail%40example.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="mailto:amirdrgo@gmail.com"><img src="https://img.shields.io/badge/Email-amirdrgo%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
 About Me
