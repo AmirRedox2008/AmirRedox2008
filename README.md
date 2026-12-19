@@ -1,11 +1,11 @@
 
 <h1 align="center">Hi, I'm Amir Maraghi</h1>
 
-<h3 align="center">Backend Developer · Machine Learning Enthusiast</h3>
+<h3 align="center">Backend Developer · Machine Learning Developer</h3>
 
 <p align="center">
 <a href="https://github.com/AmirRedox2008"><img src="https://img.shields.io/badge/GitHub-AmirRedox2008-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
-<a href="mailto:youremail@example.com"><img src="https://img.shields.io/badge/Email-youremail%40example.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
+<a href="mailto:amirdrgo@gmail.com"><img src="https://img.shields.io/badge/Email-youremail%40example.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
 About Me
